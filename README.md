@@ -32,10 +32,15 @@ Ask in your own words, for example:
 Content checks are free. Writing and pictures spend your workspace's credits, and the skill
 tells Claude to show the cost and ask first.
 
-## Claude on the web, desktop and phone
+## Claude Desktop
 
-Those use HueFold's connector instead, with a HueFold sign-in and no API key. See
-[Connect HueFold](https://www.huefold.com/developers/connect).
+Download the [HueFold extension](https://github.com/huefold-ai/huefold-claude/releases/tag/desktop-v1.1.0)
+(`huefold-1.1.0.mcpb`), open it with Claude Desktop, and paste an API key when it asks.
+
+## Claude on the web and phone
+
+Those use HueFold's connector, with a HueFold sign-in and no API key. It works in Claude
+Desktop too. See [Connect HueFold](https://www.huefold.com/developers/connect).
 
 ## What it can reach
 
