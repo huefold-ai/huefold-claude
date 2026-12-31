@@ -1,0 +1,19 @@
+{
+  "name": "huefold",
+  "displayName": "HueFold",
+  "version": "0.1.0",
+  "description": "Check pages for thin and duplicate content, and write or illustrate them with HueFold AI models, from Claude Code.",
+  "author": {
+    "name": "HueFold",
+    "url": "https://huefold.com"
+  },
+  "homepage": "https://huefold.com/developers",
+  "license": "MIT",
+  "keywords": [
+    "content",
+    "seo",
+    "ai writing",
+    "ai images"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

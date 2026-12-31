@@ -1,0 +1,17 @@
+{
+  "name": "huefold",
+  "owner": {
+    "name": "HueFold",
+    "url": "https://huefold.com"
+  },
+  "description": "HueFold for Claude Code: content checks and AI writing and pictures from your HueFold workspace.",
+  "plugins": [
+    {
+      "name": "huefold",
+      "source": "./huefold",
+      "description": "Check pages for thin and duplicate content, and write or illustrate them with HueFold AI models.",
+      "version": "0.1.0",
+      "category": "content"
+    }
+  ]
+}

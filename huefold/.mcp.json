@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "huefold": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@huefold/mcp-server@^1.1.0"
+      ],
+      "env": {
+        "HUEFOLD_API_KEY": "${HUEFOLD_API_KEY}",
+        "HUEFOLD_BASE_URL": "${HUEFOLD_BASE_URL:-https://huefold.com/api/platform/v1}"
+      }
+    }
+  }
+}
